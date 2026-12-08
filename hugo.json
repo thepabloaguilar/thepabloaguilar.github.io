@@ -16,7 +16,12 @@
   "title": "thepabloaguilar",
   "titleCaseStyle": "chicago",
   "imaging": {
-    "quality": 80
+    "jpeg": {
+      "quality": 80
+    },
+    "png": {
+      "quality": 80
+    }
   },
   "caches": {
       "images": {
@@ -25,7 +30,7 @@
    },
   "languages": {
     "en": {
-      "languageName": "English",
+      "label": "English",
       "weight": 1,
       "description": "Pablo Aguilar's personal blog. Here you can find techonology blog posts and talks that I presented\n",
       "menu": {
@@ -52,13 +57,15 @@
           }
         ]
       },
-      "homeInfoParams": {
-        "Title": "Hi there 👋",
-        "Content": "Welcome to my blog"
+      "params": {
+        "homeInfoParams": {
+          "Title": "Hi there 👋",
+          "Content": "Welcome to my blog"
+        }
       }
     },
     "pt-br": {
-      "languageName": "Português",
+      "label": "Português",
       "weight": 2,
       "description": "Blog pessoal onde vocë pode encontrar posts sobre tecnologia e palestrar que apresentei.\n",
       "menu": {
@@ -85,9 +92,11 @@
           }
         ]
       },
-      "homeInfoParams": {
-        "Title": "Aobaa, bão?! 👋",
-        "Content": "Bem vindo ao meu blog."
+      "params": {
+        "homeInfoParams": {
+          "Title": "Aobaa, bão?! 👋",
+          "Content": "Bem vindo ao meu blog."
+        }
       }
     }
   },
